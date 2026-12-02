@@ -726,19 +726,19 @@ const var [[[getScore, setScore], setScore], setScore] = use(0)!
 
 ## SI
 
-Gulf of Mexico features AEMI, which stands for Automatic-Exclamation-Mark-Insertion. If you forget to end a statement with an exclamation mark, Gulf of Mexico will helpfully insert one for you!
+Gulf of Mexico features SEMI, which stands for Super-Exclamation-Mark-Insertion. If you forget to end a statement with an exclamation mark, Gulf of Mexico will helpfully insert one for you!
 
 ```java
 print("Hello world") // This is fine
 ```
 
-Similarly... Gulf of Mexico also features ABI, which stands for Automatic-Bracket-Insertion. If you forget to close your brackets, Gulf of Mexico will pop some in for you!
+Similarly... Gulf of Mexico also features SBI, which stands for Super-Bracket-Insertion. If you forget to close your brackets, Gulf of Mexico will pop some in for you!
 
 ```java
 print("Hello world" // This is also fine
 ```
 
-Similarly.... Gulf of Mexico also features AQMI, which stands for Automatic-Quotation-Marks-Insertion. If you forget to close your string, Gulf of Mexico will do it for you!
+Similarly.... Gulf of Mexico also features SQMI, which stands for Super-Quotation-Marks-Insertion. If you forget to close your string, Gulf of Mexico will do it for you!
 
 ```java
 print("Hello world // This is fine as well
