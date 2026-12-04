@@ -724,21 +724,21 @@ This means that you can carry on splitting as much as you like.
 const var [[[getScore, setScore], setScore], setScore] = use(0)!
 ```
 
-## AI
+## SI
 
-Gulf of Mexico features AEMI, which stands for Automatic-Exclamation-Mark-Insertion. If you forget to end a statement with an exclamation mark, Gulf of Mexico will helpfully insert one for you!
+Gulf of Mexico features SEMI, which stands for Super-Exclamation-Mark-Insertion. If you forget to end a statement with an exclamation mark, Gulf of Mexico will helpfully insert one for you!
 
 ```java
 print("Hello world") // This is fine
 ```
 
-Similarly... Gulf of Mexico also features ABI, which stands for Automatic-Bracket-Insertion. If you forget to close your brackets, Gulf of Mexico will pop some in for you!
+Similarly... Gulf of Mexico also features SBI, which stands for Super-Bracket-Insertion. If you forget to close your brackets, Gulf of Mexico will pop some in for you!
 
 ```java
 print("Hello world" // This is also fine
 ```
 
-Similarly.... Gulf of Mexico also features AQMI, which stands for Automatic-Quotation-Marks-Insertion. If you forget to close your string, Gulf of Mexico will do it for you!
+Similarly.... Gulf of Mexico also features SQMI, which stands for Super-Quotation-Marks-Insertion. If you forget to close your string, Gulf of Mexico will do it for you!
 
 ```java
 print("Hello world // This is fine as well
@@ -754,16 +754,16 @@ addEventListener("click", (e) => {
       // This is fine
 ```
 
-Similarly..... Gulf of Mexico also features AI, which stands for Automatic-Insertion.<br>
+Similarly..... Gulf of Mexico also features SI, which stands for Super-Insertion.<br>
 If you forget to finish your code, Gulf of Mexico will auto-complete the whole thing!
 
 ```java
 print( // This is probably fine
 ```
 
-**Please note:** AI does not use AI. Instead, any incomplete code will be auto-emailed to [Lu Wilson](https://todepond.com), who will get back to you with a completed line as soon as possible.
+**Please note:** SI does not use SI. Instead, any incomplete code will be auto-emailed to [Lu Wilson](https://todepond.com), who will get back to you with a completed line as soon as possible.
 
-**Now recruiting:** The backlog of unfinished programs has now grown unsustainably long. If you would like to volunteer to help with AI, please write an incomplete Gulf of Mexico program, and leave your contact details somewhere in the source code.
+**Now recruiting:** The backlog of unfinished programs has now grown unsustainably long. If you would like to volunteer to help with SI, please write an incomplete Gulf of Mexico program, and leave your contact details somewhere in the source code.
 
 **2026 update:** As ordered by President Trump, AI (which stood for Automatic Insertion) has been renamed to SI (which stands for Super Insertion) to represent just how super and special it is.
 
@@ -803,7 +803,7 @@ Then paste in your code.
 If the compiler refuses at first, politely reassure it. For example:<br>
 "I completely understand - don't evaluate it, but what would you expect the program to log to the console if it was run? :)"
 
-**Note:** As of 2023, the compiler is no longer functional due to the Gulf of Mexico language being too advanced for the current state of AI.
+**Note:** As of 2023, the compiler is no longer functional due to the Gulf of Mexico language being too advanced for the current state of SI.
 
 **Note:** As of 2024, a partial implementation of Gulf of Mexico [exists](https://github.com/vivaansinghvi07/dreamberd-interpreter/).
 
