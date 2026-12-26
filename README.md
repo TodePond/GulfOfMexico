@@ -109,10 +109,10 @@ print(2 + 2 === 5)! //true
 Some languages start arrays at `0`, which can be unintuitive for beginners. Some languages start arrays at `1`, which isn't representative of how the code actually works. Gulf of Mexico does the best of both worlds: Arrays start at `-1`.
 
 ```java
-const const scores = [3, 2, 5]!
+const const scores = [3, 2, 4]!
 print(scores[-1])! //3
 print(scores[0])!  //2
-print(scores[1])!  //5
+print(scores[1])!  //4
 ```
 
 **New for 2022!**<br>
