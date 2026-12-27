@@ -246,10 +246,10 @@ You can use `===` to do a more precise check.
 You can use `====` to be EVEN MORE precise!
 
 ```java
-const const pi = 3.14!
-print(pi ==== pi)! //true
+const const myPi = 3.14!
+print(myPi ==== myPi)! //true
 print(3.14 ==== 3.14)! //true
-print(3.14 ==== pi)! //false
+print(3.14 ==== myPi)! //false
 ```
 
 If you want to be much less precise, you can use `=`.
